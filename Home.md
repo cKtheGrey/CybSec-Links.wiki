@@ -1,5 +1,3 @@
-Welcome to the CybSec-Links wiki!
-
 # General Knowledge / News
 
 [Daniel Miessler's CybSec Blog](https://danielmiessler.com/)
@@ -10,7 +8,7 @@ Welcome to the CybSec-Links wiki!
 
 [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/)
 
-## Security and Privacy
+# Security and Privacy
 
 [Automated System Hardening - writes script that you can deploy.](https://privacy.sexy/)
 
@@ -40,7 +38,7 @@ Welcome to the CybSec-Links wiki!
 
 [Disposable Temporary Phone Number](https://7sim.org/)
 
-### Penetration Testing and Hacking
+# Penetration Testing and Hacking
 
 [A collection of awesome lists for hackers, pentesters & security researchers.](https://github.com/cKtheGrey/Hacking-Collection)
 
