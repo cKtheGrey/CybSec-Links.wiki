@@ -54,4 +54,6 @@ Welcome to the CybSec-Links wiki!
 
 [Large collection of OSINT Resources](https://sizeof.cat/post/osint-resources/)
 
+[Extensive OSINT Tools List](https://github.com/jivoi/awesome-osint)
+
 [OSINT tool to search fast for accounts by username across 574 sites.](https://github.com/p1ngul1n0/blackbird)
