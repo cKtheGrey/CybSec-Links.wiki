@@ -38,7 +38,7 @@ Welcome to the CybSec-Links wiki!
 
 [Disposable Temporary E-Mail Address](https://www.guerrillamail.com/)
 
-[Disposable temporary phone number](https://7sim.org/)
+[Disposable Temporary Phone Number](https://7sim.org/)
 
 ### Penetration Testing and Hacking
 
