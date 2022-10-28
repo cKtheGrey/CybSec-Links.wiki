@@ -4,19 +4,28 @@
 
 [The Daily Swig - News](https://portswigger.net/daily-swig/cybercrime)
 
+[Security News Weekly Summary](https://www.itsecuritynews.info/category/weekly-summary/)
+
+[Schneier on Security](https://www.schneier.com/)
+
+[Cyber Attack Events](https://www.hackread.com/cyber-events/)
+
+[Malwarebytes Blog](https://www.malwarebytes.com/blog)
+________________________________________________________________________________________________________
+
 [Master List: I Compiled and Ranked Every Major Studying Resource for A+, Network+, and Security+ Here! - Reddit ](https://www.reddit.com/r/CompTIA/comments/i7hx4t/master_list_i_compiled_and_ranked_every_major/)
 
 [Security Certification Roadmap](https://pauljerimy.com/security-certification-roadmap/)
 
 # Security and Privacy
 
-[Automated System Hardening - writes script that you can deploy.](https://privacy.sexy/)
+[Automated System Hardening - writes a script that you can deploy.](https://privacy.sexy/)
 
 [Link List of Privacy Tools](https://www.privacytools.io/)
 
 [The Hitchhiker’s Guide to Online Anonymity](https://anonymousplanet.org/guide.html)
 
-[Collection of Open Source and Privacy focused Software](https://prism-break.org/en/)
+[Collection of Open Source and Privacy-focused Software](https://prism-break.org/en/)
 
 [The Paranoid Bible](https://paranoidsbible.tumblr.com/library)
 
