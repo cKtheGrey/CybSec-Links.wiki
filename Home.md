@@ -27,6 +27,8 @@ ________________________________________________________________________________
 
 [Collection of Open Source and Privacy-focused Software](https://prism-break.org/en/)
 
+[Personal Cyber Security | TLDR](https://github.com/ABCIncs/personal-security-checklist/blob/master/2_TLDR_Short_List.md)
+
 [The Paranoid Bible](https://paranoidsbible.tumblr.com/library)
 
 [macOS Security and Privacy Guide](https://github.com/drduh/macOS-Security-and-Privacy-Guide)
